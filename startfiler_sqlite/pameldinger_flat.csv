@@ -1,0 +1,9 @@
+student_id;navn;epost;emnekode;emnenavn;faglaerer;semester
+1001;Sølvi Øst;solvi@example.no;DAT100;Introduksjon til databaser;Ada Lunde;H2026
+1002;Amir Khan;amir@example.no;DAT100;Introduksjon til databaser;Ada Lunde;H2026
+1003;Åse Berg;ase@example.no;DAT100;Introduksjon til databaser;Ada Lunde;H2026
+1001;Sølvi Øst;solvi@example.no;PRO100;Programmering;Lin Nygård;H2026
+1004;Oda Li;oda@example.no;PRO100;Programmering;Lin Nygård;H2026
+1005;Chen Wu;chen@example.no;NET100;Nettverk;Iman Sol;H2026
+1002;Amir Khan;amir@example.no;DAT100;Introduksjon til databaser;Ada Lunde;V2026
+1006;Sølvi Øst;solvi2@example.no;PRO100;Programmering;Lin Nygård;V2026
